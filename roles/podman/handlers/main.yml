@@ -1,7 +1,7 @@
 ---
 - name: Restart systemd-tmpfiles
   become: true
-  command:
+  ansible.builtin.command:
     cmd: systemd-tmpfiles --create
   changed_when: true
 

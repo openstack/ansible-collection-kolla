@@ -1,0 +1,5 @@
+---
+upgrade:
+  - |
+    On Rocky Linux, Docker Engine is now installed using packages built for
+    Rocky Linux rather than CentOS Stream.

@@ -35,7 +35,7 @@
 - name: Install docker rpm gpg key
   become: true
   # noqa command-instead-of-module
-  command:
+  ansible.builtin.command:
     cmd: "rpm --import /etc/pki/rpm-gpg/RPM-GPG-KEY-docker"
   changed_when: docker_yum_gpgkey_download is changed
   when: docker_yum_gpgcheck | bool

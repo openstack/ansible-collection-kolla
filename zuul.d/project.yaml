@@ -7,6 +7,17 @@
       - release-notes-jobs-python3
     check:
       jobs:
+        # NOTE: Keep the versions in sync with tox.ini.
+        - openstack-tox-linters: &ack_linters
+            required-projects:
+              - name: github.com/ansible-collections/ansible.posix
+                override-checkout: 2.2.2
+              - name: github.com/ansible-collections/community.general
+                override-checkout: 13.5.2
+            vars:
+              tox_environment:
+                ANSIBLE_POSIX_SRC: "{{ ansible_user_dir }}/src/github.com/ansible-collections/ansible.posix"
+                COMMUNITY_GENERAL_SRC: "{{ ansible_user_dir }}/src/github.com/ansible-collections/community.general"
         - kolla-ansible-debian-trixie:
             files: &ack_files
               - roles/
@@ -48,6 +59,7 @@
             files: *ack_files
     gate:
       jobs:
+        - openstack-tox-linters: *ack_linters
         - kolla-ansible-debian-trixie:
             files: *ack_files
         - kolla-ansible-debian-trixie-podman:

@@ -23,8 +23,8 @@ appreciated and should follow the standard [Gerrit
 workflow](https://docs.openstack.org/contributors/).
 
 -  We communicate using the #openstack-kolla irc channel.
--  File bugs, blueprints, track releases, etc on
-   [Launchpad](https://launchpad.net/ansible-collection-kolla).
+-  File bugs and feature requests in the Kolla Ansible project on
+   [Launchpad](https://bugs.launchpad.net/kolla-ansible).
 -  Attend weekly
    [meetings](https://docs.openstack.org/kolla/latest/contributor/meeting.html#meeting-agenda).
 -  Contribute [code](https://opendev.org/openstack/ansible-collection-kolla).

@@ -9,11 +9,11 @@ to set up and use Gerrit:
 
    https://docs.openstack.org/contributors/code-and-documentation/quick-start.html
 
-Bugs should be filed on Launchpad:
+Bugs should be filed in the Kolla Ansible project on Launchpad:
 
-   https://bugs.launchpad.net/ansible-collection-kolla
+   https://bugs.launchpad.net/kolla-ansible
 
 For more specific information about contributing to this repository, see the
-replace with the service it implements contributor guide:
+ansible-collection-kolla contributor guide:
 
    https://docs.openstack.org/ansible-collection-kolla/latest/contributor/contributing.html

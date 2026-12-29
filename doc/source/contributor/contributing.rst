@@ -24,27 +24,9 @@ The source repository for this project can be found at:
 Communication
 ~~~~~~~~~~~~~
 
-ansible-collection-kolla shares communication channels with Kolla.
-
-IRC Channel
-    ``#openstack-kolla`` (`channel logs`_) on `OFTC <http://oftc.net>`_
-
-Weekly Meetings
-    On Wednesdays at 15:00 UTC in the IRC channel (`meetings logs`_)
-
-Mailing list (prefix subjects with ``[kolla]``)
-    http://lists.openstack.org/pipermail/openstack-discuss/
-
-Meeting Agenda
-    https://wiki.openstack.org/wiki/Meetings/Kolla
-
-Whiteboard (etherpad)
-    Keeping track of CI gate status, release status, stable backports,
-    planning and feature development status.
-    https://etherpad.openstack.org/p/KollaWhiteBoard
-
-.. _channel logs: http://eavesdrop.openstack.org/irclogs/%23openstack-kolla/
-.. _meetings logs:  http://eavesdrop.openstack.org/meetings/kolla/
+ansible-collection-kolla shares its communication channels, weekly meeting and
+whiteboard with Kolla. See the `Kolla contributor guide
+<https://docs.openstack.org/kolla/latest/contributor/contributing.html#communication>`__.
 
 Contacting the Core Team
 ~~~~~~~~~~~~~~~~~~~~~~~~

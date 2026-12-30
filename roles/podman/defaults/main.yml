@@ -37,6 +37,7 @@ run_default_subdirectories:
   - "/run/libvirt"
   - "/run/nova"
   - "/run/openvswitch"
+  - "/run/ovn"
 
 # Podman containers config
 podman_custom_config: {}

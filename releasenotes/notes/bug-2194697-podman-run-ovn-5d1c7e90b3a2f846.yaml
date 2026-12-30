@@ -1,0 +1,8 @@
+---
+fixes:
+  - |
+    Fixes an issue with Podman where the OVN containers did not start after
+    a host reboot, because ``/run/ovn`` did not exist. To apply the fix to an
+    existing deployment, run ``kolla-ansible bootstrap-servers``. If you
+    override ``run_default_subdirectories``, add ``/run/ovn`` to your list.
+    `LP#2194697 <https://bugs.launchpad.net/kolla-ansible/+bug/2194697>`__
